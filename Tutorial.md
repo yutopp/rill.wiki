@@ -33,3 +33,27 @@ def main():int {
   printf("Hello World\n")
 }
 ```
+
+## 3. Variable
+
+mutable variable.
+
+    val a: mutable(int) = 10;
+
+and assign variable.
+
+    a = 20
+
+immutable variable and type inference.
+
+    val b = 20;
+
+We cannot rewrite a immutable variable.
+
+    b = 10 // error
+
+## Type
+
+## Class
+
+## Template
