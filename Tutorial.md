@@ -29,7 +29,7 @@ helloworld
 helloworld.rill
 
 ```
-def main():int => {
+def main():int {
   printf("Hello World\n")
 }
 ```
