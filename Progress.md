@@ -1,0 +1,27 @@
+- [ ] template
+    - [x] class template
+    - [ ] extern class template
+    - [x] function template
+    - [ ] extern function template
+- [x] function
+- [x] class
+    - [ ] copy ctor
+    - [ ] move ctor
+- [ ] overload
+    - [x] best match
+    - [x] qual match
+    - [ ] conv match
+    - [x] exact match
+- [ ] template function resolution
+    - [x] implicit template parameter instantiation
+    - [ ] specialize
+- [ ] type attributes
+    - [x] holder kind(ref, val, let)
+    - [x] mutability kind(mutable, const, immutable)
+    - [ ] lifetime kind(static, local, managed, unmanaged)
+    - [ ] shared
+- [x] function call
+    - [x] normal
+    - [x] member
+    - [x] universal
+- [ ] compile error
