@@ -29,7 +29,7 @@ $ docker run -it --rm -v $(pwd):/cibase yutopp/rill-build-env
 
 ### 試してみる
 
-(binaryenの制約に引っかかったか、バグを踏み抜いたようでabortするので簡単なコードを使います)
+(binaryenの制約に引っかかったかバグを踏み抜いたようでabortするため、簡単なコードを使います)
 
 1. サンプルをコンパイルする(Dockerコンテナ)
 
